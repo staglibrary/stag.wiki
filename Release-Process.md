@@ -18,4 +18,6 @@ Then, on GitHub:
   * In the description, copy the section of the CHANGELOG corresponding to this release
 * Click 'Publish Release'.
 
+If there is a milestone corresponding to this release, go to [https://github.com/stagorg/stag/milestones](https://github.com/stagorg/stag/milestones) and close the milestone.
+
 Take a break to reward yourself :)
