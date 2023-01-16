@@ -17,6 +17,7 @@ Then, on GitHub:
   * Release title is `Version X.Y.Z`
   * In the description, copy the section of the CHANGELOG corresponding to this release
 * Click 'Publish Release'.
+* Create a new branch from `main` called `docs-X.Y.Z`. This will automatically update the documentation on the website.
 
 If there is a milestone corresponding to this release, go to [https://github.com/stagorg/stag/milestones](https://github.com/stagorg/stag/milestones) and close the milestone.
 
