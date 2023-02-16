@@ -3,7 +3,6 @@ To release a new version of the STAG library, use the following process.
 * Checkout a new release branch locally: `git checkout -b release-X.Y.Z
 * Update the `stag_lib/stag.h` file with the new release version
 * Update `test/stag_test.cpp` with the new release version
-* Update `docs/conf.py` with the new release version
 * Update the CHANGELOG, replacing the 'unreleased' section with the release version and date
 * Build and test the code, and ensure all tests pass
 * Commit the changes
