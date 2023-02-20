@@ -25,7 +25,7 @@ The automatically generated documentation comes from a variety of sources:
 - markdown files in the `docs` directory (e.g. `getting-started.md`)
 - documentation comments in source code header files (e.g. `graph.h`)
 - doxygen configuration files including `Doxyfile.in` and `DoxygenLayout.xml`
-- static files configured in `Doxyfile.in` (e.g. the CSS files in `docss/doxygen-awesome-css`)
+- static files configured in `Doxyfile.in` (e.g. the CSS files in `docs/doxygen-awesome-css`)
 
 After making a change to the source, you can rebuild the documentation locally to see the effect it has on the generated documentation.
 
