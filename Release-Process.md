@@ -4,6 +4,7 @@ To release a new version of the STAG library, use the following process.
 * Update the `stag_lib/stag.h` file with the new release version
 * Update `test/stag_test.cpp` with the new release version
 * Update the CHANGELOG, replacing the 'unreleased' section with the release version and date
+* Update the `getting-started.md` document to use the latest release number in the installation instructions
 * Build and test the code, and ensure all tests pass
 * Commit the changes
 * Push the release branch to GitHub: `git push --set-upstream origin release-X.Y.Z`
