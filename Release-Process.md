@@ -20,6 +20,7 @@ Then, on GitHub:
   * In the description, copy the section of the CHANGELOG corresponding to this release
 * Click 'Publish Release'.
 * Create a new branch from `main` called `docs-X.Y.Z`. This will automatically update the documentation on the website.
+* Once the new documentation is pushed to the staglibrary website, update the `index.html` file in the `docs/cpp` directory of the staglibrary git repository to redirect to the new docs version.
 
 If there is a milestone corresponding to this release, go to [https://github.com/stagorg/stag/milestones](https://github.com/stagorg/stag/milestones) and close the milestone.
 
