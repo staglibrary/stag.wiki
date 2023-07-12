@@ -17,7 +17,8 @@ Then, on GitHub:
 * Fill in the release details
   * create a new tag named `vX.Y.Z` where X.Y.Z is the new release version
   * Release title is `Version X.Y.Z`
-  * In the description, copy the section of the CHANGELOG corresponding to this release
+  * In the description, copy the section of the CHANGELOG corresponding to this release.
+  * Add a table with a link to the documentation page and source code downloads - check a previous release for examples of the table format.
 * Click 'Publish Release'.
 * Create a new branch from `main` called `docs-X.Y.Z`. This will automatically update the documentation on the website.
 * Once the new documentation is pushed to the staglibrary website, update the `index.html` file in the `docs/cpp` directory of the staglibrary git repository to redirect to the new docs version.
